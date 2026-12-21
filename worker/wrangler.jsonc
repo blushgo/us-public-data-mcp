@@ -1,0 +1,18 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "us-public-data-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "vars": {
+    "SEC_USER_AGENT": "USPublicDataMCP/1.0 (contact: dzq1007650105@gmail.com)"
+  },
+  "services": [
+    { "binding": "SVC_SEC_FORM_D", "service": "sec-form-d-api" },
+    { "binding": "SVC_SAM_GOV", "service": "sam-gov-api" },
+    { "binding": "SVC_FMCSA", "service": "fmcsa-carriers-api" },
+    { "binding": "SVC_NPI", "service": "npi-healthcare-api" },
+    { "binding": "SVC_SEC_FORM_4", "service": "sec-form-4-api" },
+    { "binding": "SVC_GRANTS_GOV", "service": "grants-gov-api" }
+  ]
+}

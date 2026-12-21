@@ -1,0 +1,58 @@
+{
+  "name": "us-public-data-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for US public data: SEC Form D funding leads, SAM.gov contracts, FMCSA carriers, CMS NPI providers, SEC Form 4 insider trades, Grants.gov grants. Free preview, RapidAPI key, or x402 USDC.",
+  "type": "module",
+  "license": "MIT",
+  "author": "blushgo",
+  "homepage": "https://us-public-data-mcp.blushdata.workers.dev/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blushgo/us-public-data-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/blushgo/us-public-data-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sec",
+    "form-d",
+    "form-4",
+    "sam-gov",
+    "fmcsa",
+    "npi",
+    "grants-gov",
+    "leads",
+    "x402",
+    "usdc",
+    "rapidapi"
+  ],
+  "bin": {
+    "us-public-data-mcp": "dist/stdio.js"
+  },
+  "files": [
+    "dist/stdio.js",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && esbuild worker/src/index.ts --bundle --format=esm --outfile=worker/dist/worker.js --target=es2022",
+    "build:stdio": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p worker/tsconfig.json",
+    "start": "node dist/stdio.js",
+    "dev:worker": "wrangler dev --config worker/wrangler.jsonc"
+  },
+  "mcpName": "io.github.blushgo/us-public-data-mcp",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.blushgo/us-public-data-mcp",
+  "title": "US Public Data MCP",
+  "description": "Live US public data for AI agents: SEC Form D funding, SAM.gov contracts, FMCSA carriers, CMS NPI providers, SEC Form 4 insider trades, Grants.gov grants.",
+  "repository": {
+    "url": "https://github.com/blushgo/us-public-data-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://us-public-data-mcp.blushdata.workers.dev/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://us-public-data-mcp.blushdata.workers.dev/mcp"
+    }
+  ]
+}

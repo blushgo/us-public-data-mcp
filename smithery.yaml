@@ -1,0 +1,15 @@
+runtime: typescript
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      rapidApiKey:
+        type: string
+        description: Optional RapidAPI key for full results. Leave empty for the free 3-record preview.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['dist/stdio.js'],
+      env: config.rapidApiKey ? { RAPIDAPI_KEY: config.rapidApiKey } : {}
+    })

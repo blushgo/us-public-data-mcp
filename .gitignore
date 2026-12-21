@@ -1,0 +1,9 @@
+node_modules/
+dist/
+worker/dist/
+.wrangler/
+*.log
+.env
+.env.*
+.dev.vars
+worker/.wrangler/
