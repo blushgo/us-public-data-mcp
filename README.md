@@ -12,6 +12,12 @@ https://us-public-data-mcp.blushdata.workers.dev/mcp
 - Health: <https://us-public-data-mcp.blushdata.workers.dev/health>
 - Server card: <https://us-public-data-mcp.blushdata.workers.dev/.well-known/mcp.json>
 
+## Directory listings
+
+[![blushgo/us-public-data-mcp MCP server](https://glama.ai/mcp/servers/blushgo/us-public-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/blushgo/us-public-data-mcp)
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/blushgo/us-public-data-mcp), where you can browse its tools, check its quality score, and test it online with the MCP Inspector.
+
 ## Tools
 
 | Tool | What it returns |
